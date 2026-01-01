@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Personal Portfolio">
+    <meta name="keyword" content="developer, web designer, digital marketing">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <title>Portfolio | About</title>
+    
+  <body>
+    <!-- home start -->
+     <header>
+        <nav class="navbar navbar-expand-lg bg-warning">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">MyPortfolio</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav m-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="HomePage.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="aboutPage.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="porfolioPage.html">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="servicePage.html">Service</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="contactPage.html">Contact</a>
+                    </li>
+                    
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+                </div>
+            </div>
+        </nav>
+        <!-- introduction start -->
+             <section class="container mt-5">
+            <div class="row">
+                <div class="col">
+                    <h1>Hello! I'm Lionel Messi i </h1>
+                    <p>Web Developer | Digital Marketer | Graphic Designer</p>
+                    <p>Lionel Messi is an Argentine professional footballer born on June 24, 1987, in Rosario, Argentina. He is widely regarded as one of the greatest footballers in history, having won eight Ballon d'Ors and numerous other accolades throughout his career. Messi has scored over 890 senior career goals and provided over 400 assists,.</p>
+                    <a class="btn btn-primary" href="#" role="button">My CV</a>
+                    <a class="btn btn-primary" href="contactPage.html" role="button">Contact</a>
+                </div>
+                <div class="col text-center">
+                    <img class="rounded-circle" src="Image/image 2.jpg" alt="img1" height="300px" width="400px">
+                </div>
+            </div>
+         </section>
+         
+        <!-- introduction end -->
+        
+     </header>
+   
+ 
+
+          </div>
+          <div class="container card shadow p-4 my-5 text-center">
+            <h4>Direct Communication</h4>
+            <h6>Phone Number: +8801789452458</h6>
+            <h6>Email: mehedi@gmail.com</h6>
+          </div>
+           
+       
+     <!-- about start -->
+      <section class="container">
+        <div class="row">
+            <div class="col">
+                
+        <section class="hero container">
+        <h1>Contact</h1>
+        <form id="form" class="row g-3 needs-validation ps-5 pe-5" novalidate>
+            <input type="text" class="form-control" id="validationCustom01" placeholder="Full Name*" required>
+            <input type="email" class="form-control" id="validationCustom01" placeholder="Enter your Email*" required>
+            <input type="tel" class="form-control" id="validationCustom01" placeholder="Enter your Mobile Number*" required>
+            <input type="file" class="form-control" id="validationCustom01" placeholder="Enter any picture or documents">
+            <textarea name="" id="" cols="6" placeholder="Enter your message"></textarea>
+            <div class="col-6 mb-4">
+                <button class="btn btn-primary" type="submit">Submit form</button>
+            </div>
+        </form>
+        </section>
+     <script>
+        form.addEventListener('submit', event => {
+      if (!form.checkValidity()) {
+        event.preventDefault()
+        event.stopPropagation()
+        form.classList.add('was-validated')
+      }else alert('Submitted')
+
+      
+    }, false)
+     </script>
+
+
+            </div>
+            <div class="col">
+                <div class="card">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3650.3881923669387!2d90.36631897456239!3d23.80479127863337!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c0d6cbacf387%3A0x370f03ffc32cdd8!2z4KaG4Kam4Kaw4KeN4Ka2IOCmrOCmv-CmnOCnjeCmnuCmvuCmqCDgppMg4Kaq4KeN4Kaw4Kav4KeB4KaV4KeN4Kak4Ka_IOCmh-CmqOCmuOCnjeCmn-Cmv-Cmn-Cmv-CmieCmnw!5e0!3m2!1sbn!2sbd!4v1763027852900!5m2!1sbn!2sbd" width="500" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+        <!--  -->
+
+      </section>
+
+     
+     <!-- about end -->
+     
+      <!-- footer start -->
+       <footer>
+        <div class="text-bg-primary p-3 text-center">&copy; 2025 Messi | Allrights reserved
+            <p id="date"></p>
+        </div>
+       </footer>
+       <script src="js/custom.js"></script>
+      <!-- footer end -->
+       
+
+    <script src="js/bootstrap.bundle.js"></script>
+  </body>
+</html>
